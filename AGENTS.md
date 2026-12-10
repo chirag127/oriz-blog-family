@@ -1,0 +1,18 @@
+# Oriz Family blog hub: agent instructions
+
+Family hub at `oriz.in/blog/family/`. Next.js 16 static export with fumadocs-mdx, one static Cloudflare
+Worker. Read `okf/index.md` first: `okf/site.md` has the build, URLs, checks and deploy; `okf/decisions.md`
+has the content rules.
+
+## Commands
+
+Run `pnpm typecheck`, `pnpm lint`, `pnpm test`, `pnpm build`, `pnpm check:budget`, `pnpm check:files` and
+`pnpm test:e2e` (after a build). Healthy output is listed in `okf/site.md`.
+
+## Rules
+
+- Posts are `content/<category>/<subcategory>/<slug>.mdx`; categories and subcategories must exist in
+  `lib/taxonomy.ts`. Never write a bare `<=` or `<` before a digit in MDX.
+- `sensitive: true` must keep ads off. No runtime AI. No sticky UI.
+- Deploy only to workers.dev here; routes on oriz.in are added by the Finalize stage.
+- Pin exact versions. Commit only your own paths.

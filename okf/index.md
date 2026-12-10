@@ -12,4 +12,4 @@ The family hub covers family money and paperwork, parenting, weddings, relations
 - [Decisions](decisions.md): taxonomy, layout, frontmatter, YMYL and sensitive rules, migration choices.
 - `../migration.json`: every old item that belongs to this hub, with status `migrated`, `merged` or `pending`.
 
-The site shell (Next.js 16 static export) is built in a later stage in this same repo.
+- [Site](site.md): Next.js 16 static export, fumadocs-mdx macro collection, URLs, checks and the workers.dev deploy.
