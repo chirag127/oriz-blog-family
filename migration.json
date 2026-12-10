@@ -12,8 +12,8 @@
   "counts": {
     "total": 44,
     "migrated": 1,
-    "merged": 36,
-    "pending": 7
+    "merged": 43,
+    "pending": 0
   },
   "items": [
     {
@@ -243,9 +243,9 @@
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-3-safe-sex-101.mdx",
       "old_url_guess": "https://blog.oriz.in/blog/navigating-physical-relationships/part-3-safe-sex-101/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Clinical sexual health belongs to the health hub (womens-and-mens-health/sexual-and-reproductive-health); listed here so it is not lost. Needs a sourced rewrite with sensitive: true."
+      "new_slug": "relationships-marriage-guide-india",
+      "status": "merged",
+      "note": "Rewritten as Part 3 (sexual health as a couple): barriers, testing, PrEP and PEP, NACO ICTCs; personal details dropped. sensitive: true. The health hub may still add a clinical post."
     },
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-4-navigating-dating-apps.mdx",
@@ -264,9 +264,9 @@
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-6-exploring-bisexuality.mdx",
       "old_url_guess": "https://blog.oriz.in/blog/navigating-physical-relationships/part-6-exploring-bisexuality/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Only queer-app safety was merged; needs its own sourced post in relationships-and-marriage."
+      "new_slug": "queer-relationships-rights-india",
+      "status": "merged",
+      "note": "Rewritten with Navtej (2018), Supriyo (2023) and the DFS 28 Aug 2024 advisory; personal details dropped. sensitive: true."
     },
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-7-communicate-what-you-want.mdx",
@@ -292,37 +292,37 @@
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-10-healthy-enjoyable-relationships.mdx",
       "old_url_guess": "https://blog.oriz.in/blog/navigating-physical-relationships/part-10-healthy-enjoyable-relationships/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Summary post; to be merged into a future relationships pillar."
+      "new_slug": "relationships-marriage-guide-india",
+      "status": "merged",
+      "note": "Summary post merged into the relationships pillar (consent, honesty, safety, collaboration)."
     },
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-11-reality-of-dating.mdx",
       "old_url_guess": "https://blog.oriz.in/blog/navigating-physical-relationships/part-11-reality-of-dating/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Dating confidence topic; future post in relationships-and-marriage."
+      "new_slug": "dating-confidence-self-worth-india",
+      "status": "merged",
+      "note": "Merged: halo effect, app trap, fatalism; personal details dropped."
     },
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-13-building-confidence.mdx",
       "old_url_guess": "https://blog.oriz.in/blog/navigating-physical-relationships/part-13-building-confidence/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Dating confidence topic; future post in relationships-and-marriage."
+      "new_slug": "dating-confidence-self-worth-india",
+      "status": "merged",
+      "note": "Merged: competence-first confidence and social skills."
     },
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-14-overcoming-financial-barrier.mdx",
       "old_url_guess": "https://blog.oriz.in/blog/navigating-physical-relationships/part-14-overcoming-financial-barrier/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Dating on a budget; future post linking to couple-finance."
+      "new_slug": "dating-on-a-budget-india",
+      "status": "merged",
+      "note": "Rewritten as its own post: stability vs wealth, no debt for dates, bill splitting, club-bill scam."
     },
     {
       "old_path": "oriz-site/content/blog/navigating-physical-relationships/part-15-irresistible-personality.mdx",
       "old_url_guess": "https://blog.oriz.in/blog/navigating-physical-relationships/part-15-irresistible-personality/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "Dating confidence topic; future post in relationships-and-marriage."
+      "new_slug": "dating-confidence-self-worth-india",
+      "status": "merged",
+      "note": "Merged: listening, emotional regulation, honesty, humour."
     }
   ]
 }
