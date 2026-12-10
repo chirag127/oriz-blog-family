@@ -8,7 +8,11 @@ export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = allPosts();
-  const newest = posts.map((p) => p.updated).sort().at(-1) ?? '2026-12-11';
+  const newest =
+    posts
+      .map((p) => p.updated)
+      .sort()
+      .at(-1) ?? '2026-12-11';
   const entries: MetadataRoute.Sitemap = [{ url: absoluteUrl(), lastModified: newest }];
   for (const category of CATEGORIES) {
     const inCategory = postsIn(category.slug);
