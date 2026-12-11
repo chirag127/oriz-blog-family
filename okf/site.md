@@ -12,7 +12,7 @@ generated:
 ## Location (2026-12-11)
 
 - Checked out at `hubs/oriz-blog-family/` in `chirag127/oriz-guides` (blog umbrella), which sits at
-  `guides/` in `chirag127/oriz` (top umbrella). Workspace path: `C:/ws/repos/own/public/oriz-guides/hubs/oriz-blog-family`.
+  `guides/` in `chirag127/oriz-root` (top umbrella). Workspace path: `C:/ws/repos/own/public/oriz-in/guides/hubs/oriz-blog-family`.
 - Builds are self-contained: no `../` paths to other repos. The kit is vendored as tarballs in `vendor/`.
 
 ## Stack (2026-12-11)

@@ -8,7 +8,7 @@ has the content rules.
 
 - Repo `chirag127/oriz-blog-family`, checked out as a submodule at `hubs/oriz-blog-family/` in the blog
   umbrella `chirag127/oriz-guides`. That umbrella is itself the `guides/` submodule of the top umbrella
-  `chirag127/oriz` (home site, with `apps/` = oriz-apps and `kit/` = oriz-kit).
+  `chirag127/oriz-root` (home site, with `apps/` = oriz-apps and `kit/` = oriz-kit).
 - Shared blog assets (the `/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy and blog
   rules, new-hub template) live in oriz-guides, not here. Read the umbrella `AGENTS.md` for cross-hub work.
 - This hub has no relative paths to sibling repos. The kit comes in as tarballs in `vendor/`.
