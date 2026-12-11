@@ -4,6 +4,16 @@ Family hub at `oriz.in/blog/family/`. Next.js 16 static export with fumadocs-mdx
 Worker. Read `okf/index.md` first: `okf/site.md` has the build, URLs, checks and deploy; `okf/decisions.md`
 has the content rules.
 
+## Location
+
+- Repo `chirag127/oriz-blog-family`, checked out as a submodule at `hubs/oriz-blog-family/` in the blog
+  umbrella `chirag127/oriz-guides`. That umbrella is itself the `guides/` submodule of the top umbrella
+  `chirag127/oriz` (home site, with `apps/` = oriz-apps and `kit/` = oriz-kit).
+- Shared blog assets (the `/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy and blog
+  rules, new-hub template) live in oriz-guides, not here. Read the umbrella `AGENTS.md` for cross-hub work.
+- This hub has no relative paths to sibling repos. The kit comes in as tarballs in `vendor/`.
+- Commit and push here first, then bump the pointer in oriz-guides.
+
 ## Commands
 
 Run `pnpm typecheck`, `pnpm lint`, `pnpm test`, `pnpm build`, `pnpm check:budget`, `pnpm check:files` and

@@ -44,4 +44,7 @@ generated:
 - `making-friends-in-your-20s` (10) was merged into `building-adult-friendships-boundaries-india`. `navigating-physical-relationships` (14 of 15; part 12 is in the style hub) was partly merged into `dating-matrimonial-safety-india`; 7 parts are `pending`.
 - Rewrites drop the personal details in the old posts (the original reader's city, employer, age and orientation) and give general guidance.
 - `guide-to-solo-intimacy` and `navigating-physical-relationships/part-3-safe-sex-101` are clinical sexual health and belong to the health hub. Part 3 is listed here as `pending` so it is not lost.
-- Old URLs in `migration.json` are guesses. The Finalize stage adds 301 redirects.
+- Old URLs in `migration.json` are guesses. The Finalize stage adds 301 redirects; the redirect list
+  builder lives in the umbrella `chirag127/oriz-guides`, not in this hub.
+- The `oriz-site/...` paths above are historical source paths. The oriz-site repo was backed up and
+  deleted on 2026-12-11.

@@ -9,6 +9,12 @@ generated:
 
 # Site build and deploy
 
+## Location (2026-12-11)
+
+- Checked out at `hubs/oriz-blog-family/` in `chirag127/oriz-guides` (blog umbrella), which sits at
+  `guides/` in `chirag127/oriz` (top umbrella). Workspace path: `C:/ws/repos/own/public/oriz-guides/hubs/oriz-blog-family`.
+- Builds are self-contained: no `../` paths to other repos. The kit is vendored as tarballs in `vendor/`.
+
 ## Stack (2026-12-11)
 
 - Next.js 16.5.1 App Router, `output: 'export'`, `basePath: '/blog/family'`, `trailingSlash: true`, webpack build.
