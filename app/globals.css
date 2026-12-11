@@ -151,8 +151,23 @@
     transition-duration: 150ms;
   }
 }
-/* Workaround for kit bug (reported to kit-layout): the search button's aria-label omits the visible
-   "Ctrl K" hint, which fails axe label-content-name-mismatch. Hide the hint until the kit fixes it. */
-.oriz-shell header search kbd {
-  display: none;
+/* Kit search button: md:not-sr-only resets white-space, so "Search family guides..." wrapped beside the
+   Ctrl K hint in the fixed 14rem button. Keep it on one line and let the button grow to fit. */
+.oriz-shell header search [data-slot="search-label"] {
+  white-space: nowrap;
+}
+@media (min-width: 48rem) {
+  .oriz-shell header search button {
+    width: auto;
+    min-width: 14rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-slot="site-sidebar"],
+  [data-slot="site-sidebar"] *,
+  [data-slot="tooltip-content"],
+  [data-slot="tooltip-content"] * {
+    animation-duration: 0.01ms;
+    transition-duration: 0.01ms;
+  }
 }

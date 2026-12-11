@@ -15,7 +15,10 @@ generated:
 - fumadocs-mdx 16.1.1 uses the macro API: the collection is `lib/collection.ts` (`defineCollections` from
   `fumadocs-mdx/macro`, `async: false`). Global MDX plugins live in `source.config.ts`. There is no `.source/`
   folder and no `fumadocs-mdx` CLI in this version.
-- Shell, SEO, consent and ads come from the vendored oriz-kit tarballs in `vendor/` (`file:` dependencies).
+- Shell, SEO, consent and ads come from the vendored oriz-kit tarballs in `vendor/` (`file:` dependencies):
+  layout 0.2.0, ads 0.2.0, consent 0.2.0, seo 0.2.0 (kit commit 83c9487). Layout 0.2.0 collapses the desktop
+  sidebar to a 56 px rail that peeks a 256 px overlay on hover or focus, and loads Base UI tooltips in their own chunk.
+- Delete `.next` before a build after a kit upgrade; a stale cache keeps old CSS.
 - Tailwind 4 with `@tailwindcss/typography` for post bodies. System font. Light and dark from the kit theme script.
 
 ## URLs (2026-12-11)
@@ -62,8 +65,3 @@ generated:
 - `.github/workflows/deploy.yml` deploys on push to `main` with repo secrets `CLOUDFLARE_API_TOKEN` and
   `CLOUDFLARE_ACCOUNT_ID`. Preview: `https://oriz-blog-family.whyiswhen.workers.dev/blog/family/`.
 - The Finalize stage adds the `oriz.in/blog/family*` routes. This repo does not.
-
-## Known workaround
-
-- The kit search button fails axe `label-content-name-mismatch` (its aria-label omits the visible `Ctrl K`
-  hint). `app/globals.css` hides the hint until `@chirag127/layout` is fixed (reported to the kit owner).
