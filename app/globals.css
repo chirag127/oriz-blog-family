@@ -151,17 +151,6 @@
     transition-duration: 150ms;
   }
 }
-/* Kit search button: md:not-sr-only resets white-space, so "Search family guides..." wrapped beside the
-   Ctrl K hint in the fixed 14rem button. Keep it on one line and let the button grow to fit. */
-.oriz-shell header search [data-slot="search-label"] {
-  white-space: nowrap;
-}
-@media (min-width: 48rem) {
-  .oriz-shell header search button {
-    width: auto;
-    min-width: 14rem;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   [data-slot="site-sidebar"],
   [data-slot="site-sidebar"] *,
